@@ -1,0 +1,75 @@
+.login_continer{
+   -fx-background-color: #eee;
+}
+
+.login_logo_continer {
+   -fx-background-color: #123a31;
+   -fx-alignment: center;
+}
+
+.login_logo_continer Text { 
+   -fx-font-size: 2em;
+   -fx-fill: #fff;
+   -fx-font-weight: 700;
+   -fx-font-family: "Arial";
+}
+
+.login_logo_continer FontAwesomeIconView {
+   -fx-fill:  #ecf39e;
+}
+
+/* -------------------------------- */
+
+#account-selaction-propmpt{
+   -fx-font-weight: 400;
+}
+.account_selector {
+   -fx-background-color: #ecf39e;
+}
+
+.account_selector .label {
+   -fx-text-fill: #123a31;
+   -fx-size: 1.1em;
+}
+
+.account_selector .arrow{
+   -fx-background-color: #123a31;
+}
+
+#choice-box-popup-menu {
+   -fx-background-color: #ecf39e;
+}
+
+/* ------------------------------ */
+.login_form_continer {
+   -fx-spacing: 10;
+   -fx-alignment: top_left;
+}
+
+.login_form_continer Label { 
+   -fx-font-size: 1.1em;
+   -fx-font-weight: bold;
+   -fx-fill: #000;
+}
+
+.input_feild { 
+   -fx-background-color: #fff;
+   -fx-pref-height: 35;
+   -fx-font-size: 1.2em;
+}
+
+.login_form_continer Button {
+   -fx-background-color: #123a31;
+   -fx-text-fill: #fff;
+   -fx-pref-width: 350;
+   -fx-pref-height: 30;
+   -fx-font-size: 1.2em;
+}
+
+.login_form_continer Button:hover {
+   -fx-cursor: hand;
+}
+
+.error_lbl{
+   -fx-text-fill: red;
+}
