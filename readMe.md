@@ -72,5 +72,5 @@ mvn compile #for compile the project
 don't be affraide about the dependecies such as javaFX jar files or any othe lib like font awoswome because when ypui inserated in the pom.xml file (package.json in node)  maven will atomaticlly download it and build the projet .
 my allah bless you deves
 
-# authoer : boulhamhe lahcen nidhal 
+# authoer : boulgamh lahcen nidhal 
 
