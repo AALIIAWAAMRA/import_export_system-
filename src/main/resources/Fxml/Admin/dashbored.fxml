@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="1050.0" styleClass="continer" stylesheets="@../../css/Admine/dashbored.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sec_ing.Controllers.Admin.DashboredController">
+   <children>
+      <HBox maxHeight="51.0" prefHeight="51.0" prefWidth="1050.0" styleClass="hbox_continer" stylesheets="@../../css/Admine/admine.css" AnchorPane.bottomAnchor="598.6666666666666" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="-5.0">
+         <children>
+            <AnchorPane prefHeight="30.0" prefWidth="300.0">
+               <children>
+                  <HBox prefHeight="40.0" prefWidth="300.0">
+                     <children>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../images/User%20Profile%2002.png" />
+                           </image>
+                        </ImageView>
+                        <Text layoutX="-8.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Administrateur" translateX="-8.0" translateY="-1.0">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin>
+                        </Text>
+                     </children>
+                     <padding>
+                        <Insets left="20.0" top="20.0" />
+                     </padding>
+                  </HBox>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="30.0" prefWidth="200.0">
+               <HBox.margin>
+                  <Insets left="529.0" />
+               </HBox.margin>
+               <children>
+                  <HBox prefHeight="40.0" prefWidth="200.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                     <children>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../images/Bell%2001.png" />
+                           </image>
+                           <HBox.margin>
+                              <Insets left="130.0" />
+                           </HBox.margin>
+                        </ImageView>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../images/Settings.png" />
+                           </image>
+                           <HBox.margin>
+                              <Insets left="10.0" />
+                           </HBox.margin>
+                        </ImageView>
+                     </children>
+                     <padding>
+                        <Insets top="20.0" />
+                     </padding>
+                  </HBox>
+               </children>
+            </AnchorPane>
+         </children>
+      </HBox>
+      <AnchorPane prefHeight="465.0" prefWidth="1050.0">
+         <children>
+            <Label fx:id="date_lbl" styleClass="date_lbl" text="2024-02-02 8:30 AM" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="64.0" />
+            <Text fx:id="user_name_text" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="user_name" text="Salut,Toufike" AnchorPane.leftAnchor="17.0" AnchorPane.topAnchor="64.0" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

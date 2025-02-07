@@ -1,7 +1,7 @@
 package sec_ing.Controllers.Admin;
 
 public class AdminConttroler {
-   AdminConttroler() {
+   public AdminConttroler() {
       System.out.println("create with secsess");
    }
 

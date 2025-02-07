@@ -1,0 +1,15 @@
+.hbox_continer {
+   -fx-background-color: #FFFFFF;
+   -fx-spacing: 10;
+   -fx-padding: 0 10 10 10;
+   -fx-alignment: top_left;
+}     
+
+
+.hbox_continer Text{
+   -fx-font-size: 1.3em;
+   -fx-font-family: Roboto;
+   -fx-alignment: center;
+   -fx-font-weight: bold;
+   
+}

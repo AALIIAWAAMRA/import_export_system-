@@ -1,0 +1,14 @@
+.continer {
+   -fx-background-color: #E8E8E8;
+}
+
+.user_name{
+   -fx-font-size: 2.2em;
+   -fx-font-family: Roboto;
+}
+
+.date_lbl{
+   -fx-text-fill: #aaa;
+   -fx-font-size: 1.6em;
+   -fx-font-family: Roboto;
+}

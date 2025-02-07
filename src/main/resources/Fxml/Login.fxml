@@ -4,12 +4,12 @@
 <?import javafx.scene.control.ChoiceBox?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.PasswordField?>
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Text?>
-
 
 <AnchorPane prefHeight="400.0" prefWidth="700.0" styleClass="login_continer" stylesheets="@../css/login.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sec_ing.Controllers.LoginController">
    <children>
@@ -17,7 +17,7 @@
          <children>
             <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../images/checklist_12247279.png" />
+                  <Image url="@../images/white_tagline%201.png" />
                </image>
             </ImageView>
             <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Logciel De Logistique" />
@@ -46,7 +46,7 @@
                   </ImageView>
                </graphic>
             </Label>
-            <TextField fx:id="passwd_input" styleClass="input_feild" />
+            <PasswordField fx:id="passwd_input" styleClass="input_feild" />
             <Button fx:id="login_btn" mnemonicParsing="false" text="se connecter" />
             <Label fx:id="errr_lbl" styleClass="error_lbl" />
          </children>

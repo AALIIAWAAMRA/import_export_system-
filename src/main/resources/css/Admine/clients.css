@@ -1,0 +1,57 @@
+.Anchorepane{
+   -fx-start-margin: -10;
+}
+
+.First_H_box {
+   -fx-background-color: #135050;
+   -fx-alignment: center;
+}
+
+Label {
+   -fx-text-fill: #fff;
+   -fx-font-weight: bold;
+   -fx-font-size: 1.6em;
+   -fx-font-family: Roboto;
+}
+
+.TextFeild {
+   -fx-padding: 6.37 10 6.37 10;
+   -fx-background-radius: 0;
+   -fx-pref-height: 25;
+}
+
+.btn_recherche{
+   -fx-background-color: #A9B8B8;
+   -fx-text-fill: #135050;
+   -fx-font-size: 1.1em;
+   -fx-font-family: Roboto;
+   -fx-background-radius: 0;
+   -fx-pref-height: 25;
+}
+
+.btn_ajoute{
+   -fx-text-fill: #fff;
+   -fx-font-weight: bold;
+   -fx-font-size: 1.6em;
+   -fx-font-family: Roboto;
+   -fx-background-color: transparent;
+}
+
+.ListView{
+   -fx-background-color: #000
+}
+
+.main_cellList {
+   -fx-background-color: #A9B8B8;
+   -fx-alignment: center;
+   -fx-text-fill: #072B2B;
+   -fx-spacing: 100;
+}
+
+.main_cellList Label {
+   -fx-text-fill: #072B2B;
+   -fx-font-weight: bold;
+   -fx-font-size: 1.3em;
+   -fx-font-family: Roboto;
+
+}
