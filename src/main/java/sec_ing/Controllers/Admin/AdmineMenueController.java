@@ -6,6 +6,7 @@ import java.util.ResourceBundle;
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
 import javafx.scene.control.Button;
+import sec_ing.Models.Model;
 
 
 
@@ -44,9 +45,32 @@ public class AdmineMenueController implements Initializable {
     @FXML
     private Button btnSeDeconnecter;
 
+    private void addListneres() {
+        btnTableauDeBord.setOnAction(_ -> onDashborde());
+        btnClients.setOnAction(_ -> onClients());
+        btnEmployes.setOnAction(_-> onEmplyees());
+    }
+    
+    private void onDashborde() {
+        Model.getInstance().getViewFactory().getSelectedMenueItem().set("Dashbored");
+        ;
+    }
+
+    private void onClients() {
+        Model.getInstance().getViewFactory().getSelectedMenueItem().set("Clients");
+        ;
+    }
+
+    private void onEmplyees() {
+        Model.getInstance().getViewFactory().getSelectedMenueItem().set("Employees");
+        ;
+    }
+    
+    
+
     @Override
     public void initialize(URL location, ResourceBundle resources) {
-        
+        addListneres();
     }
 
 }

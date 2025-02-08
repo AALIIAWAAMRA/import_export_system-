@@ -56,9 +56,9 @@ public class CleintsController  implements Initializable {
             // row.getChildren().addAll(nis_lbl, nif_lbl);
             
          if (getIndex() % 2 == 0) {
-               row.setStyle("-fx-background-color: green;");
+               row.setStyle("-fx-background-color: #A9B8B8;");
          } else {
-               row.setStyle("-fx-background-color: #eee;");
+               row.setStyle("-fx-background-color: #D9D9D9;");
          }
          setGraphic(row);
       }

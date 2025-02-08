@@ -45,7 +45,7 @@ public class LoginController implements Initializable {
     public void initialize(URL location, ResourceBundle resources) {
         user_nam_input.setPromptText("saizier votre nom ");
         passwd_input.setPromptText("saisir votre mot de pass ");
-        login_btn.setOnAction(event -> onLogin());
+        login_btn.setOnAction( _ -> onLogin());
     }
 
     public void onLogin() {
@@ -66,24 +66,23 @@ public class LoginController implements Initializable {
 
     public void validateAdminLogin() {
         chek_blank();
-        DatabaseConnection connencetNow = new DatabaseConnection();
-        Connection connect = connencetNow.getConnection();
-        String Statement = "select  * from  admin where mot_de_passe = '" + passwd_input.getText()
+        // DatabaseConnection connencetNow = new DatabaseConnection();
+        Connection connect = DatabaseConnection.getConnection();
+        String statement = "select  * from  admin where mot_de_passe = '" + passwd_input.getText()
                 + "'   and nom_utilisateur = '" + user_nam_input.getText() + "'";
-        System.out.println("----------------------------dd");
         try {
             Statement my_statment = connect.createStatement();
-            ResultSet resulat_query = my_statment.executeQuery(Statement);
+            ResultSet resulat_query = my_statment.executeQuery(statement);
             while (resulat_query.next()) {
                 if (resulat_query.getInt(1) == 1) {
                     Stage stage = (Stage) user_nam_input.getScene().getWindow();
                     Model.getInstance().getViewFactory().closeStage(stage);
                     Model.getInstance().getViewFactory().showAdminWindow();
                 } else {
+                    System.out.println("err");
                     errr_lbl.setText("the passwd or the user name is incorect");
                     user_nam_input.setText("");
                     passwd_input.setText("");
-
                 }
             }
         }catch (SQLException err){

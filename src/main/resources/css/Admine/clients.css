@@ -41,17 +41,18 @@ Label {
    -fx-background-color: #000
 }
 
-.main_cellList {
+.cellList {
    -fx-background-color: #A9B8B8;
    -fx-alignment: center;
    -fx-text-fill: #072B2B;
    -fx-spacing: 100;
 }
 
-.main_cellList Label {
+.cellList Label {
    -fx-text-fill: #072B2B;
    -fx-font-weight: bold;
    -fx-font-size: 1.3em;
    -fx-font-family: Roboto;
-
 }
+
+
